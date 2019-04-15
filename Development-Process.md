@@ -1,6 +1,5 @@
-* All work should be done in a branch that corresponds to the number of the github issue. 
-* Sprint branches should be name after the sprint. For example, sprint_1 would be the first sprint branch.
-* Feature branches should be named after the issue number. For example, 11_description_of_branch (github issue 11 with descriptive name)
+* All work should be done in a branch that corresponds to the sprint and github issue. 
+* Sprint branches should be name after the sprint. For example, `sprint-1` would be the first sprint branch.
 
 ## Working on a feature
 
