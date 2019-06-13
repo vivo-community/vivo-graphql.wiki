@@ -1,2 +1,1 @@
-* [Development Process](Development-Process)
-* [Using Github Issues](Using-Github-Issues)
+Moved to [scholars-discovery wiki](https://github.com/vivo-community/scholars-discovery/wiki)
